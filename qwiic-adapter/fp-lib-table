@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "modulino-carrier")(type "KiCad")(uri "${KIPRJMOD}/../carrier/modulino-carrier.pretty")(options "")(descr "Adafruit 5358 halves (shared with the carrier)"))
+)

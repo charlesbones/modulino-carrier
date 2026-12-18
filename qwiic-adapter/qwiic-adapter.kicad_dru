@@ -1,0 +1,5 @@
+(version 1)
+# ESD3324P (DFN2510-10, 0.5 mm pitch) pads are 0.15 mm apart; allow 0.15 mm around U1/U2 only.
+(rule "ESD3324P fine pitch"
+  (constraint clearance (min 0.15mm))
+  (condition "A.memberOfFootprint('U1') || A.memberOfFootprint('U2') || B.memberOfFootprint('U1') || B.memberOfFootprint('U2')"))
